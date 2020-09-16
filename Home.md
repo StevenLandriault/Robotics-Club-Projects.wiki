@@ -1,6 +1,8 @@
 # UVIC Robotics Club work
 This Wiki consists of projects I have worked on as part of the UVIC robotics club
-## Rover Overview
+## Rover Objectives
+The rover's objectives can be found at the following link:
+[Rover Objectives](https://circ.cstag.ca/2020/tasks/)
 ## Rover Pinout Diagrams
 The Rover Pinout Diagrams are diagrams that were created in KiCad that detail how the Rover's electrical systems were interconnected.
 ### The Arm Pinout diagram
